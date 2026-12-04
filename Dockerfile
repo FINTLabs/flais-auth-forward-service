@@ -1,4 +1,4 @@
-FROM gradle:8.12.1-jdk21 as builder
+FROM gradle:9.9.2-jdk21 as builder
 USER root
 COPY . .
 RUN gradle --no-daemon build
